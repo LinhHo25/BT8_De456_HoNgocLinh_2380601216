@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GUI", "GUI\GUI.csproj", "{76505B39-248C-41D2-A355-C96FE6D04494}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BUS", "BUS\BUS.csproj", "{46C4C707-C96A-4868-8601-30EA30EE1655}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{7786460F-A7C0-4547-9EA1-301189CC26E7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{76505B39-248C-41D2-A355-C96FE6D04494}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76505B39-248C-41D2-A355-C96FE6D04494}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76505B39-248C-41D2-A355-C96FE6D04494}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76505B39-248C-41D2-A355-C96FE6D04494}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46C4C707-C96A-4868-8601-30EA30EE1655}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46C4C707-C96A-4868-8601-30EA30EE1655}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46C4C707-C96A-4868-8601-30EA30EE1655}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46C4C707-C96A-4868-8601-30EA30EE1655}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7786460F-A7C0-4547-9EA1-301189CC26E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7786460F-A7C0-4547-9EA1-301189CC26E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7786460F-A7C0-4547-9EA1-301189CC26E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7786460F-A7C0-4547-9EA1-301189CC26E7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B40B505E-C261-4AFD-8CEE-97658D9A0DD9}
+	EndGlobalSection
+EndGlobal
