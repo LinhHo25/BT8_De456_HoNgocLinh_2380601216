@@ -235,9 +235,10 @@
             this.dgvDiaPhuong.Name = "dgvDiaPhuong";
             this.dgvDiaPhuong.RowHeadersWidth = 51;
             this.dgvDiaPhuong.RowTemplate.Height = 24;
+            this.dgvDiaPhuong.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvDiaPhuong.Size = new System.Drawing.Size(593, 331);
             this.dgvDiaPhuong.TabIndex = 3;
-            //this.dgvDiaPhuong.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvDiaPhuong_CellContentClick);
+            this.dgvDiaPhuong.SelectionChanged += new System.EventHandler(this.dgvDiaPhuong_SelectionChanged);
             // 
             // Column1
             // 
@@ -279,6 +280,7 @@
             this.MainMenuStrip = this.menuStrip1;
             this.Name = "Form1";
             this.Text = "Thông tin địa phương";
+            this.Load += new System.EventHandler(this.Form1_Load);
             this.menuStrip1.ResumeLayout(false);
             this.menuStrip1.PerformLayout();
             this.groupBox1.ResumeLayout(false);

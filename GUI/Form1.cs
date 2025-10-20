@@ -210,5 +210,26 @@ namespace GUI
             XuatSaoKe formBaoCao = new XuatSaoKe();
             formBaoCao.Show();
         }
+
+        private void dgvDiaPhuong_SelectionChanged(object sender, EventArgs e)
+        {
+            // Kiểm tra xem có dòng nào được chọn không
+            if (dgvDiaPhuong.SelectedRows.Count > 0)
+            {
+                // Lấy dòng được chọn đầu tiên
+                DataGridViewRow row = dgvDiaPhuong.SelectedRows[0];
+
+                // Kiểm tra xem dòng có hợp lệ không (phòng trường hợp là dòng mới để thêm)
+                if (row != null && !row.IsNewRow)
+                {
+                    // Gán giá trị từ các ô của dòng được chọn vào các control
+                    // Dùng ?.ToString() để tránh lỗi nếu giá trị là null
+                    txtMaDP.Text = row.Cells[0].Value?.ToString();
+                    txtTenDP.Text = row.Cells[1].Value?.ToString();
+                    txtSoCaNhiemMoi.Text = row.Cells[2].Value?.ToString();
+                    cboTrangThai.Text = row.Cells[3].Value?.ToString();
+                }
+            }
+        }
     }
 }
